@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Life Partners</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body,html{height:100%;scroll-behavior:smooth;}
+    body{
+      font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+      color:#fff;
+      background:linear-gradient(45deg,#ff6ec4,#7873f5,#4ade80,#facc15,#f87171,#60a5fa);
+      background-size:2000% 2000%;
+      animation:bgShift 15s ease infinite;
+    }
+
+    @keyframes bgShift{
+      0%{background-position:0% 50%}
+      25%{background-position:50% 100%}
+      50%{background-position:100% 50%}
+      75%{background-position:50% 0%}
+      100%{background-position:0% 50%}
+    }
+
+    section{
+      height: fixed;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      background:rgba(255,255,255,0.08);
+      backdrop-filter:blur(12px);
+      border-radius:24px;
+      margin:20px;
+      padding:40px;
+      box-shadow:0 12px 30px rgba(0,0,0,0.3);
+      text-align:center;
+      transition:transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    section:hover{
+      transform:scale(1.02);
+      box-shadow:0 18px 40px rgba(0,0,0,0.4);
+    }
+
+    h1{font-size:2.5rem;margin-bottom:16px;color:#fff}
+    h2{font-size:1.8rem;margin:20px 0;color:#fffa}
+    h3{font-size:1.2rem;margin-bottom:20px;color:#fffd}
+
+    .logo img{width:150px;height:150px;border-radius:50%;box-shadow:0 4px 15px rgba(0,0,0,0.5)}
+
+    .socials{display:flex;justify-content:center;gap:18px;margin:20px 0}
+    .socials img{width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,0.15);padding:6px;transition:0.3s;cursor:pointer}
+    .socials img:hover{background:rgba(255,255,255,0.3);transform:translateY(-5px)}
+    .buttons a { display:inline-block; text-decoration:none; }
+.buttons button {
+  padding:12px 20px;
+  border:none;
+  border-radius:14px;
+  color:#fff;
+  font-weight:700;
+  cursor:pointer;
+  transition:transform .18s ease, box-shadow .18s ease;
+  box-shadow:0 6px 18px rgba(0,0,0,0.25);
+  font-size:0.95rem;
+}
+
+    .buttons{display:flex;justify-content:center;flex-wrap:wrap;gap:16px;margin-top:20px}
+    .buttons button{
+      padding:12px 20px;
+      border:none;
+      border-radius:14px;
+      background:linear-gradient(135deg,rgba(255,255,255,0.2),rgba(255,255,255,0.05));
+      color: black;
+      font-weight:bold;
+      cursor:pointer;
+      transition:all 0.3s ease;
+    }
+    .buttons button:hover{background:green;transform:translateY(-4px)}
+
+    nav{
+      position:fixed;
+      top:50%;
+      left:25px;
+      transform:translateY(-50%);
+      display:flex;
+      flex-direction:column;
+      gap:16px;
+      z-index:1000;
+    }
+    .buttons a { display:inline-block; text-decoration:none; }
+.buttons button {
+  padding:12px 20px;
+  border:none;
+  border-radius:14px;
+  color:#fff;
+  font-weight:700;
+  cursor:pointer;
+  transition:transform .18s ease, box-shadow .18s ease;
+  box-shadow:0 6px 18px rgba(0,0,0,0.25);
+  font-size:0.95rem;
+}
+    nav a{
+      width:16px;
+      height:16px;
+      border-radius:50%;
+      background:#fff;
+      opacity:0.5;
+      transition:0.3s;
+      text-indent:-9999px;
+      position:relative;
+    }
+    nav a:hover::after{
+      content:attr(data-label);
+      position:absolute;
+      left:28px;
+      top:50%;
+      transform:translateY(-50%);
+      background:rgba(0,0,0,0.7);
+      color: #fff;
+      padding:4px 8px;
+      border-radius:6px;
+      white-space:nowrap;
+      font-size:0.8rem;
+    }
+    nav a:hover,nav a.active{opacity:1;transform:scale(1.3)}
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#page1" data-label="Home" class="active">Page 1</a>
+    <a href="#page2" data-label="Paid Services">Page 2</a>
+    <a href="#page3" data-label="Punjab Groups">Page 3</a>
+    <a href="#page4" data-label="KPK Groups">Page 4</a>
+      <a href="#page5" data-label="WhatsApp Links">Page 5</a>
+  </nav>
+
+  <!-- Page 1 -->
+  <section id="page1">
+    <div class="logo"><img src="A.jpeg" alt="Logo"></div>
+    <h1>Life Partner's</h1>
+    <h3>Love that lasts a lifetime Pakistan’s first self-service marriage community</h3>
+
+    <div class="socials">
+      <a href="#"<img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+      <a href="https://www.tiktok.com/@lifepartners11?_t=ZS-8zengyBmI8P&_r=1"<img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png" alt="TikTok"></a>
+      <a href="https://t.me/+BlI7GkHo35QzZmRk"<img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" alt="Telegram"></a>
+      <a href="#"<img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="Whatsapp"></a>
+      <a href="https://www.youtube.com/@CAD-xu9d"<img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube"></a>
+    </div>
+
+    
+  </section>
+
+  <!-- Page 2 -->
+  <section id="page2">
+    <div class="buttons">
+      <a href="https://www.facebook.com/groups/774752592109820/?ref=share&mibextid=NSMWBT" target="-blink"<button>Join Facebook Official Community</button></a>
+      <a href="https://whatsapp.com/channel/0029Vb6L5J9A2pL8QgkZ5Z2q" target="-blink"<button>Whatsapp Official <br />Channel</button></a>
+    </div>
+  </section>
+
+  <!-- Page 3 -->
+  <section id="page3">
+    <h2>⭐⭐⭐</h2>
+    <h2>PAID SERVICES</h2>
+    <div class="buttons">
+      <a href="https://chat.whatsapp.com/JgQlQlh4mPuEvzmjrofKop?mode=ems_copy_t" target="-blink"<button>⭐Whatsapp Group No.1⭐</button></a>
+      <a href="https://chat.whatsapp.com/DNjcgkrMEON8sXxthiNM0j?mode=ems_copy_t" target="-blink"<button>⭐Whatsapp Group No.2⭐</button></a>
+    </div>
+  </section>
+
+  <!-- Page 4 -->
+  <section id="page4">
+    <h2>PUNJAB CITY'S PROPOSAL GROUP'S</h2>
+    <div class="buttons">
+      <a href="https://chat.whatsapp.com/HginTNCrtcj6chXweh8JQd?mode=ems_copy_t" target="-blink"<button>Islamabad & Nearby </button></a>
+      <a href="https://chat.whatsapp.com/DivUrktgogGHcCtxqnOUCP?mode=ems_copy_t" target="-blink"<button>Lahore & Nearby</button></a>
+      <a href="https://chat.whatsapp.com/FzqwD5AT37zJA9cowUQZxD?mode=ems_copy_t" target="-blink"<button>Faisalabad</button></a>
+      <a href="https://chat.whatsapp.com/Ghm9MkQpu6FKcQLtu6pzCX?mode=ems_copy_t" target="-blink"<button>Multan</button></a>
+      <a href="https://chat.whatsapp.com/DFQHBYOWh5LIg5LsvtEXFl?mode=ems_copy_t" target="-blink"<button>Gujranwala</button></a>
+      <a href="https://chat.whatsapp.com/BaP5VkP4ZKvEN2VFV9h2XE?mode=ems_copy_t" target="-blink"<button>Sialkot</button></a>
+      <a href="https://chat.whatsapp.com/KKvSEi5Kt9K6VnP346faAB?mode=ems_copy_t" target="-blink"<button>Bahawalpur</button></a>
+      <a href="https://chat.whatsapp.com/EfaYj1LbkcNEanFWay02j8?mode=ems_copy_t" target="-blink"<button>Khushab & Nearby</button></a>
+    </div>
+  </section>
+
+  <script>
+    // Highlight active nav dot on scroll
+    const sections=document.querySelectorAll('section');
+    const navLinks=document.querySelectorAll('nav a');
+    window.addEventListener('scroll',()=>{
+      let current="";
+      sections.forEach(sec=>{
+        const secTop=sec.offsetTop;
+        if(pageYOffset>=secTop-60){current=sec.getAttribute("id");}
+      });
+      navLinks.forEach(link=>{
+        link.classList.remove("active");
+        if(link.getAttribute("href").includes(current)){
+          link.classList.add("active");
+        }
+      });
+    });
+  </script>
+
+
+  <!-- Page 5 -->
+  <section id="page5">
+    <h2>KHYBER PAKHTUNWA CITY'S & VILLAGE PROPOSAL GROUP'S</h2>
+    <div class="buttons">
+      <a href="https://chat.whatsapp.com/IkaiLjzvmLm13YFyihZARU?mode=ems_copy_t" target="_blank"><button>Kohat & Karak</button></a>
+      <a href="https://chat.whatsapp.com/HK7US0LNJe8BaacSAj5Ske?mode=ems_copy_t" target="_blank"><button>Peshawar & Nearby</button></a>
+      <a href="https://chat.whatsapp.com/DGM2KjvPLoJ7A6mjGYJcO9?mode=ems_copy_t" target="_blink"><button>Swat</button></a>
+        <a href="https://chat.whatsapp.com/Jp9nyPQQ56oIf7GKtuJ0Cv?mode=ems_copy_t"target="_blink" ><button>Mardan</button></a>
+        <a href="https://chat.whatsapp.com/BSiIVGmoZgjJs30r6cVs65?mode=ems_copy_t" target="_blink"><button>Chitral & Nearby</button></a>
+        <a href="https://chat.whatsapp.com/HT7isQ08q2d3OsxmzYgDx4?mode=ems_copy_t" target="_blink"><button>Dera Ismail Khan</button></a>
+        <a href="https://chat.whatsapp.com/FUBWKOI4eJxEPPfUG5Tqg1?mode=ems_copy_t" target="_blink"><button>Kohistan</button></a>
+        <a href="https://chat.whatsapp.com/Ey3RMiCuL2WCIImEqo6Bpt?mode=ems_copy_t" target="_blink"><button>Buner</button></a>
+        <a href="https://chat.whatsapp.com/IRfYAkvAlZpLBzmaDMVvO9?mode=ems_copy_t" target="_blink"><button>Haripur</button></a>
+        <a href="https://chat.whatsapp.com/EKKG97gwUjV5O4evgp05py?mode=ems_copy_t" target="_blink"><button>Malakand & Nearby</button></a>
+    </div>
+  </section>
+
+</body>
+</html>
